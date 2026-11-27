@@ -1,0 +1,19 @@
+# Sanal ortam ve Python önbellek dosyaları
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS sistem dosyaları
+.DS_Store
+
+# Ham veri setleri (results içindeki özet tablolar hariç)
+*.csv
+!results/*.csv
+*.pcap
+*.zip
+
+# IDE ayarları
+.vscode/
+.idea/

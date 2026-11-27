@@ -1,0 +1,16 @@
+Feature,Mean_Abs_SHAP
+Fwd Packet Length Max,4.4263487
+Subflow Fwd Bytes,2.5614526
+Init_Win_bytes_forward,1.7089541
+Fwd Packet Length Mean,1.4565619
+Destination Port,1.4409376
+Fwd Header Length,1.1712958
+Fwd IAT Max,0.7757413
+Bwd Packet Length Min,0.4668763
+Fwd IAT Total,0.46408224
+Fwd IAT Mean,0.4404843
+act_data_pkt_fwd,0.41754854
+Fwd IAT Std,0.34087718
+Subflow Fwd Packets,0.0070223673
+Avg Fwd Segment Size,0.0
+Total Length of Fwd Packets,0.0
