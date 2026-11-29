@@ -69,8 +69,8 @@ YZL_405_Part2/
 
 ### 1. Ortamı Hazırlama
 ```bash
-git clone https://github.com/OmerFarukAY/YZL-405-DDoS-Detection-SHAP.git
-cd YZL-405-DDoS-Detection-SHAP
+git clone https://github.com/OmerFarukAY/Explainable-DDoS-Detection-SHAP.git
+cd Explainable-DDoS-Detection-SHAP
 
 python3 -m venv venv
 source venv/bin/activate        # macOS / Linux
